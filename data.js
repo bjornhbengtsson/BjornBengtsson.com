@@ -7,7 +7,7 @@ export const data = [
     ["Be Still and Know I am God.jpeg", "Oil on Canvas. 24x30 in. 2025.", "Psalm 46"],
     ["The entrance of your word gives light.jpeg", "Oil paint on Canvas. 30x40 in. 2026.", "Psalm 119"],
     ["Your righteousness is like the great mountains O LORD.jpeg", "Oil Paint on Canvas. 48x60 in. 2026.", "Psalm 36"],
-    ["My help comes from the Lord, which made heaven and earth.jpeg", "Oil paint on Canvas. 30x40 in. 2026.", "Psalm 121"],
+    ["My help comes from the Lord, who made heaven and earth.jpeg", "Oil paint on Canvas. 30x40 in. 2026.", "Psalm 121"],
     ["Hind's feet on high places.jpeg", "Oil paint on Canvas. 30x40 in. 2026.", "Psalm 18"],
     ["Then shall all the trees of the wood rejoice.jpeg", "Oil on Canvas.", "Psalm 96:12"],
     ["He utters a word and the earth melts.jpeg", "Oil on Canvas Panel. 8x10 in. 2025.", "Psalm 46"],
