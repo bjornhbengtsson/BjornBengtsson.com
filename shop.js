@@ -10,4 +10,6 @@ export const shopLinks = {
     "Be Still and Know I am God.jpeg": "https://bjorn-bengtsson-shop.fourthwall.com/products/be-still-and-know-i-am-god",
     "There is a river whose streams shall make glad the city of God, The holy place of the tabernacle of the Most High.jpeg": "https://bjorn-bengtsson-shop.fourthwall.com/products/there-is-a-river-whose-streams-shall-make-glad-the-city-of-god",
     "The LORD is my Shepherd.jpeg": "https://bjorn-bengtsson-shop.fourthwall.com/products/the-lord-is-my-shepherd",
+    "Lead me to the Still Waters, O LORD.jpeg": "https://bjorn-bengtsson-shop.fourthwall.com/products/lead-me-to-the-still-waters-o-lord",
+    "My help comes from the Lord, which made heaven and earth.jpeg": "https://bjorn-bengtsson-shop.fourthwall.com/products/my-help-comes-from-the-lord-which-made-heaven-and-earth",
 };
