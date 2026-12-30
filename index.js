@@ -1,4 +1,5 @@
 import { data } from "./data.js";
+import { shopLinks } from "./shop.js";
 
 class GalleryItem {
     constructor(filename, title, info, verse) {
@@ -21,6 +22,15 @@ class GalleryItem {
             container.appendChild(verseElement);
         }
         container.appendChild(infoElement);
+        const shopUrl = shopLinks[filename];
+        if (shopUrl) {
+            const buyLink = document.createElement("a");
+            buyLink.className = "BUYPRINT";
+            buyLink.href = shopUrl;
+            buyLink.textContent = "Buy print";
+            buyLink.setAttribute("aria-label", `Buy a print of ${title}`);
+            container.appendChild(buyLink);
+        }
         document.getElementById("GALLERY").appendChild(container);
     }
 }
