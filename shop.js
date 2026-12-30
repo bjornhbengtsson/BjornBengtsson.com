@@ -6,4 +6,8 @@ export const shopLinks = {
     "Then shall all the trees of the wood rejoice.jpeg": "https://bjorn-bengtsson-shop.fourthwall.com/products/then-shall-all-the-trees-of-the-wood-rejoice",
     "Your righteousness is like the great mountains O LORD.jpeg": "https://bjorn-bengtsson-shop.fourthwall.com/products/your-righteousness-is-like-the-great-mountains-o-lord",
     "Lead me to the Rock that is Higher than I.jpeg": "https://bjorn-bengtsson-shop.fourthwall.com/products/lead-me-to-the-rock-that-is-higher-than-i",
+    "Lead me in paths of Righteousness, for Your name's sake, O LORD.jpeg": "https://bjorn-bengtsson-shop.fourthwall.com/products/lead-me-in-paths-of-righteousness-for-your-names-sake-o-lord",
+    "Be Still and Know I am God.jpeg": "https://bjorn-bengtsson-shop.fourthwall.com/products/be-still-and-know-i-am-god",
+    "There is a river whose streams shall make glad the city of God, The holy place of the tabernacle of the Most High.jpeg": "https://bjorn-bengtsson-shop.fourthwall.com/products/there-is-a-river-whose-streams-shall-make-glad-the-city-of-god",
+    "The LORD is my Shepherd.jpeg": "https://bjorn-bengtsson-shop.fourthwall.com/products/the-lord-is-my-shepherd",
 };
