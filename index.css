@@ -69,7 +69,7 @@ h1 {
 
 .BUYPRINT {
     display: inline-block;
-    margin: 8px 0 24px;
+    margin: 8px 6px 24px;
     padding: 10px 20px;
     border: 1px solid currentColor;
     color: inherit;

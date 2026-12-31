@@ -1,5 +1,5 @@
 import { data } from "./data.js";
-import { shopLinks } from "./shop.js";
+import { shopLinks, inquiryEmail } from "./shop.js";
 
 class GalleryItem {
     constructor(filename, title, info, verse) {
@@ -30,6 +30,12 @@ class GalleryItem {
             buyLink.textContent = "Buy print";
             buyLink.setAttribute("aria-label", `Buy a print of ${title}`);
             container.appendChild(buyLink);
+            const inquireLink = document.createElement("a");
+            inquireLink.className = "BUYPRINT";
+            inquireLink.href = `mailto:${inquiryEmail}?subject=${encodeURIComponent(`Original painting: ${title}`)}`;
+            inquireLink.textContent = "Inquire about original";
+            inquireLink.setAttribute("aria-label", `Inquire about the original of ${title}`);
+            container.appendChild(inquireLink);
         }
         document.getElementById("GALLERY").appendChild(container);
     }

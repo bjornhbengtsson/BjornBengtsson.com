@@ -1,3 +1,6 @@
+// Where "Inquire about original" emails go.
+export const inquiryEmail = "Bjorn.h.bengtsson21@gmail.com";
+
 // Maps an image filename (exactly as in data.js) to its Fourthwall product URL.
 // Paintings not listed here show no button.
 export const shopLinks = {
