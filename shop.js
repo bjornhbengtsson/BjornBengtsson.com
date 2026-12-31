@@ -12,4 +12,5 @@ export const shopLinks = {
     "The LORD is my Shepherd.jpeg": "https://bjorn-bengtsson-shop.fourthwall.com/products/the-lord-is-my-shepherd",
     "Lead me to the Still Waters, O LORD.jpeg": "https://bjorn-bengtsson-shop.fourthwall.com/products/lead-me-to-the-still-waters-o-lord",
     "My help comes from the Lord, who made heaven and earth.jpeg": "https://bjorn-bengtsson-shop.fourthwall.com/products/my-help-comes-from-the-lord-which-made-heaven-and-earth",
+    "He utters a word and the earth melts.jpeg": "https://bjorn-bengtsson-shop.fourthwall.com/products/he-utters-a-word-and-the-earth-melts",
 };
