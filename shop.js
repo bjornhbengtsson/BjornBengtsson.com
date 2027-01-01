@@ -1,4 +1,4 @@
-// Where "Inquire about original" emails go.
+// Where "Inquire" emails go.
 export const inquiryEmail = "Bjorn.h.bengtsson21@gmail.com";
 
 // Maps an image filename (exactly as in data.js) to its Fourthwall product URL.

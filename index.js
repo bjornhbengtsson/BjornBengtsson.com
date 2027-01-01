@@ -33,7 +33,7 @@ class GalleryItem {
             const inquireLink = document.createElement("a");
             inquireLink.className = "BUYPRINT";
             inquireLink.href = `mailto:${inquiryEmail}?subject=${encodeURIComponent(`Original painting: ${title}`)}`;
-            inquireLink.textContent = "Inquire about original";
+            inquireLink.textContent = "Inquire";
             inquireLink.setAttribute("aria-label", `Inquire about the original of ${title}`);
             container.appendChild(inquireLink);
         }
